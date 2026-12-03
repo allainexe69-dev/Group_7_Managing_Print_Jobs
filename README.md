@@ -90,9 +90,8 @@ report/          Report.tex and Report.pdf
 
 | Student ID | Name | Main tasks | Contribution |
 |------------|------|------------|--------------|
-| 23127460 | Lê Đình Minh Quân | FAIR scheduling algorithm, integration, report | 18.0% |
-| 25127127 | Nguyễn Minh Quang | Team lead, problem definition, event handling and ETA notifications | 17.5% |
-| 25127307 | Nguyễn Trí Dũng | Streamlit app, command-line replay | 17.0% |
-| 25127206 | Nguyễn Đình Hoàng Lân | Unit tests, policy benchmark | 16.5% |
-| 25127109 | Phạm Ngọc Bình Nguyên | Use case diagram, decomposition, pattern recognition, abstraction | 15.5% |
-| 25127011 | Đặng Đức Anh | Flowchart, pseudocode, README | 15.5% |
+| 23127460 | Lê Đình Minh Quân | FAIR scheduling algorithm, integration, report | 21.0% |
+| 25127127 | Nguyễn Minh Quang | Team lead, problem definition, event handling and ETA notifications | 20.5% |
+| 25127307 | Nguyễn Trí Dũng | Streamlit app, command-line replay | 20.0% |
+| 25127206 | Nguyễn Đình Hoàng Lân | Unit tests, policy benchmark, README | 19.5% |
+| 25127109 | Phạm Ngọc Bình Nguyên | Use case diagram, decomposition, pattern recognition, abstraction, flowchart, pseudocode | 19.0% |
