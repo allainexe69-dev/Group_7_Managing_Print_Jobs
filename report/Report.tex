@@ -396,41 +396,6 @@ while overtaking customers about 2.5 times less than EDF and 3.7 times less than
 FIFO. The local search reached the exact optimum in 294 of the 300 snapshots.
 
 % ======================================================================= 8
-\section{Demo application}
-The repository contains a Python package \texttt{printshop} (no dependencies), a command-line replay, a Streamlit app
-and 17 unit tests.
-\begin{lstlisting}[style=console]
-pip install -r requirements.txt
-python -m printshop.demo        # replay of the topic (add --margin 1 or --policy EDF)
-python -m printshop.benchmark   # policy comparison on random snapshots
-python -m pytest -q             # 17 passed
-streamlit run app.py            # interactive demo
-\end{lstlisting}
-
-\begin{figure}[H]
-\centering
-\includegraphics[width=\linewidth]{figures/app_after_jam.jpg}
-\caption{Streamlit app right after the jam: plan, Gantt chart with the 09:13 deadline (red line), the same moment under
-each policy, and the messages sent to customers. Staff can add jobs, report jams, mark repairs, cancel jobs and move the clock.}
-\end{figure}
-
-Excerpt of the command-line replay (\texttt{python -m printshop.demo}):
-\begin{lstlisting}[style=console]
-Step 1 - 09:09: M1 jams after 40/60 pages of J1 (repair estimate 09:19), policy FAIR
-NOTIFY [09:09:00] Customer A (J1): estimated ready at 09:11:00.
-NOTIFY [09:09:00] Customer B (J2): estimated ready at 09:13:36.
-NOTIFY [09:09:00] Customer C (J3): estimated ready at 09:12:30.
-Job  Customer     Pages  Mode    Printer  Start     Ready     Due       Status
-J1   Customer A      20  B/W     M2       09:09:00  09:11:00  --:--     planned
-J3   Customer C       5  colour  M2       09:11:00  09:12:30  09:13:00  on time (30s early)
-J2   Customer B       2  B/W     M2       09:12:30  09:13:36  --:--     planned
-
-Step 3 - 09:11: M1 is repaired earlier than expected
-NOTIFY [09:11:00] Customer B (J2): new estimate 09:12:06 (1m30s earlier) - printer M1 is back in service.
-NOTIFY [09:11:00] Customer D (J4): new estimate 09:13:42 (1m30s earlier) - printer M1 is back in service.
-\end{lstlisting}
-
-% ======================================================================= 9
 \section{Limitations and future work}
 \begin{itemize}
   \item Speeds and handling times are estimates; the app could learn them from finished jobs.
